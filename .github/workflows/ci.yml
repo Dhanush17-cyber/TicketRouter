@@ -120,6 +120,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/Dhanush17-cyber/ticketrouter:latest
-+           ghcr.io/Dhanush17-cyber/ticketrouter:${{ github.sha }}
+            ghcr.io/dhanush17-cyber/ticketrouter:latest
+            ghcr.io/dhanush17-cyber/ticketrouter:${{ github.sha }}
 
